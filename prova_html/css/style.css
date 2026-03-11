@@ -1,0 +1,53 @@
+h1 {
+    color: red;
+}
+
+#main-container {
+    border-top: 2px solid red;
+}
+
+#second-title {
+    color: green;
+    border-bottom: 2px solid green;
+    padding-bottom: 20px;
+}
+
+#h4 {
+    color: blue;
+}
+
+#h44 {
+    color: blue;
+}
+
+#h444 {
+    color: blue;
+}
+
+#geografia {
+    color: green;
+    border-bottom: 2px solid green;
+    padding-bottom: 20px;
+}
+
+#h4444 {
+    color: blue;
+}
+
+#h44444 {
+    color: blue;
+}
+
+
+#seta {
+    size-adjust: 20px;
+    width: 40px;
+    height: 60px;
+}
+
+#reference {
+    color: green;
+    border-bottom: 2px solid green;
+    padding-bottom: 20px;
+}
+
